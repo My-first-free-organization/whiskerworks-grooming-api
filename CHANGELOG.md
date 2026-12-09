@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 172
-- grooming-api: maintenance and dependency updates (2026-12-08 14:07)
+## Sprint 173
+- grooming-api: maintenance and dependency updates (2026-12-09 07:45)
